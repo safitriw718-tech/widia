@@ -1,0 +1,201 @@
+ <!-- Foto Profil -->
+    <div class="relative w-28 h-28 mx-auto mt-4 mb-4 group">
+      <img id="avatar" src="https://placehold.co/200x200/4f46e5/ffffff?text=Foto" onerror="this.src='https://placehold.co/200x200/4f46e5/ffffff?text=Foto'" alt="Foto Profil" class="w-full h-full object-cover rounded-full border-4 border-indigo-50 shadow-md">
+      
+      <!-- Overlay Ganti Foto (Muncul saat mode edit) -->
+      <label id="photoLabel" for="photoInput" class="hidden absolute inset-0 bg-black/60 text-white text-xs font-medium rounded-full flex items-center justify-center cursor-pointer transition">
+        Ganti Foto
+      </label>
+      <input type="file" id="photoInput" accept="image/*" class="hidden" onchange="updatePhoto(event)">
+    </div>
+ padding: 2px 6px;
+      background-color: #f8fafc;
+    }
+  </style>
+</head>  
+<!-- Foto Profil -->
+    <div class="relative w-28 h-28 mx-auto mt-4 mb-4 group">
+      <img id="avatar" src="https://placehold.co/200x200/4f46e5/ffffff?text=Foto" onerror="this.src='https://placehold.co/200x200/4f46e5/ffffff?text=Foto'" alt="Foto Profil" class="w-full h-full object-cover rounded-full border-4 border-indigo-50 shadow-md">
+      
+      <!-- Overlay Ganti Foto (Muncul saat mode edit) -->
+      <label id="photoLabel" for="photoInput" class="hidden absolute inset-0 bg-black/60 text-white text-xs font-medium rounded-full flex items-center justify-center cursor-pointer transition">
+        Ganti Foto
+      </label>
+      <input type="file" id="photoInput" accept="image/*" class="hidden" onchange="updatePhoto(event)">
+    </div>
+ <!-- Nama & Bio -->
+    <h1 id="name" class="text-2xl font-bold text-slate-900 mb-1">Budi Santoso</h1>
+    <p id="bio" class="text-sm text-slate-500 mb-6 leading-relaxed">Content Creator & Web Developer. Suka berbagi tips teknologi dan kreativitas digital.</p>
+
+    <!-- Daftar Tautan & Kontak -->
+    <div class="space-y-3 text-left" id="linksContainer">
+      <!-- WhatsApp -->
+      <div class="bg-emerald-50 border border-emerald-100 rounded-2xl p-3.5 transition hover:shadow-sm">
+        <a id="waLink" href="https://wa.me/6281234567890" target="_blank" class="flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <span class="w-9 h-9 rounded-xl bg-emerald-500 text-white flex items-center justify-center font-bold text-sm">WA</span>
+            <div>
+              <div class="text-xs font-semibold text-emerald-700">WhatsApp</div>
+              <div id="waText" class="text-sm font-medium text-slate-800">0812-3456-7890</div>
+            </div>
+          </div>
+          <span class="text-emerald-600 text-sm font-semibold">Chat &rarr;</span>
+        </a>
+        <input id="waInput" type="text" placeholder="Nomor WA (contoh: 628123456789)" class="hidden mt-2 w-full text-xs p-2 border border-emerald-200 rounded-lg bg-white">
+      </div>
+      <!-- YouTube -->
+      <div class="bg-rose-50 border border-rose-100 rounded-2xl p-3.5 transition hover:shadow-sm">
+        <a id="ytLink" href="https://youtube.com" target="_blank" class="flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <span class="w-9 h-9 rounded-xl bg-rose-600 text-white flex items-center justify-center font-bold text-sm">YT</span>
+            <div>
+              <div class="text-xs font-semibold text-rose-700">YouTube</div>
+              <div id="ytText" class="text-sm font-medium text-slate-800">Budi Santoso Official</div>
+            </div>
+          </div>
+          <span class="text-rose-600 text-sm font-semibold">Buka &rarr;</span>
+        </a>
+        <input id="ytInput" type="url" placeholder="URL Channel YouTube" class="hidden mt-2 w-full text-xs p-2 border border-rose-200 rounded-lg bg-white">
+      </div>
+
+      <!-- TikTok -->
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 transition hover:shadow-sm">
+        <a id="ttLink" href="https://tiktok.com" target="_blank" class="flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <span class="w-9 h-9 rounded-xl bg-slate-900 text-white flex items-center justify-center font-bold text-sm">TT</span>
+            <div>
+              <div class="text-xs font-semibold text-slate-600">TikTok</div>
+              <div id="ttText" class="text-sm font-medium text-slate-800">@budisantoso</div>
+            </div>
+          </div>
+          <span class="text-slate-700 text-sm font-semibold">Buka &rarr;</span>
+        </a>
+        <input id="ttInput" type="url" placeholder="URL Profil TikTok" class="hidden mt-2 w-full text-xs p-2 border border-slate-300 rounded-lg bg-white">
+      </div>
+
+      <!-- Instagram -->
+      <div class="bg-fuchsia-50 border border-fuchsia-100 rounded-2xl p-3.5 transition hover:shadow-sm">
+        <a id="igLink" href="https://instagram.com" target="_blank" class="flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <span class="w-9 h-9 rounded-xl bg-gradient-to-tr from-amber-500 via-pink-500 to-purple-600 text-white flex items-center justify-center font-bold text-sm">IG</span>
+            <div>
+              <div class="text-xs font-semibold text-fuchsia-700">Instagram</div>
+              <div id="igText" class="text-sm font-medium text-slate-800">@budi.santoso</div>
+            </div>
+          </div>
+          <span class="text-fuchsia-600 text-sm font-semibold">Buka &rarr;</span>
+        </a>
+        <input id="igInput" type="url" placeholder="URL Profil Instagram" class="hidden mt-2 w-full text-xs p-2 border border-fuchsia-200 rounded-lg bg-white">
+      </div>
+          <!-- Notifikasi Tersimpan -->
+    <div id="toast" class="hidden mt-4 text-xs font-medium text-emerald-600 bg-emerald-50 py-1.5 px-3 rounded-full inline-block">
+      Perubahan berhasil disimpan!
+    </div>
+  </main>
+
+  <script>
+    let isEditing = false;
+    const editableIds = ['name', 'bio', 'waText', 'ytText', 'ttText', 'igText'];
+    const STORAGE_KEY = 'portofolio_data_v1';
+    // Muat data dari localStorage saat halaman dibuka
+    window.onload = () => {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+      if (saved.avatar) document.getElementById('avatar').src = saved.avatar;
+      editableIds.forEach(id => {
+        if (saved[id]) document.getElementById(id).innerText = saved[id];
+      });
+      if (saved.waNum) {
+        document.getElementById('waInput').value = saved.waNum;
+        document.getElementById('waLink').href = `https://wa.me/${saved.waNum.replace(/\D/g, '')}`;
+      }
+      ['yt', 'tt', 'ig'].forEach(key => {
+        if (saved[key + 'Url']) {
+          document.getElementById(key + 'Input').value = saved[key + 'Url'];
+          document.getElementById(key + 'Link').href = saved[key + 'Url'];
+              }
+      });
+    };
+
+    // Beralih antara mode Lihat dan Edit
+    function toggleEdit() {
+      isEditing = !isEditing;
+      const card = document.getElementById('card');
+      const btn = document.getElementById('toggleBtn');
+      const photoLabel = document.getElementById('photoLabel');
+      const inputs = document.querySelectorAll('#linksContainer input');
+      const links = document.querySelectorAll('#linksContainer a');
+card.classList.toggle('editing', isEditing);
+      photoLabel.classList.toggle('hidden', !isEditing);
+      inputs.forEach(el => el.classList.toggle('hidden', !isEditing));
+      
+      // Aktifkan/nonaktifkan edit teks langsung
+      editableIds.forEach(id => {
+        document.getElementById(id).contentEditable = isEditing;
+      });
+
+      // Cegah link terbuka saat sedang mengedit teks di dalamnya
+      links.forEach(a => {
+        a.onclick = isEditing ? (e) => e.preventDefault() : null;
+      });
+ if (isEditing) {
+        btn.innerText = 'Simpan';
+        btn.classList.replace('bg-indigo-600', 'bg-emerald-600');
+        btn.classList.replace('hover:bg-indigo-700', 'hover:bg-emerald-700');
+        // Isi nilai awal input jika masih kosong
+        if (!document.getElementById('waInput').value) {
+          document.getElementById('waInput').value = document.getElementById('waLink').href.replace('https://wa.me/', '');
+        }
+        ['yt', 'tt', 'ig'].forEach(k => {
+          if (!document.getElementById(k + 'Input').value) {
+            document.getElementById(k + 'Input').value = document.getElementById(k + 'Link').href;
+            }
+        });
+      } else {
+        btn.innerText = 'Edit Profil';
+        btn.classList.replace('bg-emerald-600', 'bg-indigo-600');
+        btn.classList.replace('hover:bg-emerald-700', 'hover:bg-indigo-700');
+        saveData();
+      }
+    }
+// Ganti foto profil menggunakan FileReader
+    function updatePhoto(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        document.getElementById('avatar').src = e.target.result;
+        saveData();
+      };
+      reader.readAsDataURL(file);
+    }
+    // Simpan semua perubahan ke localStorage & perbarui tautan
+    function saveData() {
+      const waNum = document.getElementById('waInput').value.replace(/\D/g, '') || '6281234567890';
+      document.getElementById('waLink').href = `https://wa.me/${waNum}`;
+
+      const data = {
+        avatar: document.getElementById('avatar').src,
+        waNum: waNum
+      };
+      editableIds.forEach(id => {
+        data[id] = document.getElementById(id).innerText.trim();
+      });
+
+      ['yt', 'tt', 'ig'].forEach(key => {
+        let url = document.getElementById(key + 'Input').value.trim();
+        if (url && !url.startsWith('http')) url = 'https://' + url;
+        if (url) {
+          document.getElementById(key + 'Link').href = url;
+          data[key + 'Url'] = url;
+        }
+      });
+localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+
+      // Tampilkan pesan tersimpan singkat
+      const toast = document.getElementById('toast');
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 2500);
+    }
+  </script>
+</body>
+</html>
